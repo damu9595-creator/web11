@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Resume - Damodar Hegde</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Student Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html" class="active">Resume</a></li>
+                <li><a href="biodata.html">Bio-data</a></li>
+            </ul>
+            <div>
+                <button onclick="window.print()" class="btn-small">Print / Save PDF</button>
+                <button id="theme-toggle" class="btn-small">Dark Mode</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container card">
+        <div class="resume-header">
+            <div>
+                <h1>Damodar Hegde</h1>
+                <p>B.E. in Computer Science & Engineering (USN: 4CB24CS030)</p>
+            </div>
+            <div class="contact-info">
+                <p>USN: 4CB24CS030</p>
+                <p>Branch: B.E. (CSE)</p>
+                <p>Location: Mangaluru / Karnataka</p>
+            </div>
+        </div>
+
+        <hr>
+
+        <section class="section">
+            <h2>Career Objective</h2>
+            <p>
+                Motivated Computer Science & Engineering undergraduate seeking opportunities to build practical web applications 
+                and software solutions using HTML, JavaScript, and Python while continuously improving academic and technical performance.
+            </p>
+        </section>
+
+        <section class="section">
+            <h2>Academic Performance</h2>
+            <table class="data-table">
+                <thead>
+                    <tr>
+                        <th>Program / USN</th>
+                        <th>Branch</th>
+                        <th>SGPA</th>
+                        <th>CGPA</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>B.E. (4CB24CS030)</td>
+                        <td>Computer Science & Engineering (CSE)</td>
+                        <td>7.1</td>
+                        <td>6.9</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="section">
+            <h2>Programming & Web Skills</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="lang">Programming Languages</button>
+                <button class="filter-btn" data-filter="web">Web Technologies</button>
+            </div>
+            <ul class="skills-list">
+                <li class="skill-item" data-category="lang">Python</li>
+                <li class="skill-item" data-category="lang">JavaScript</li>
+                <li class="skill-item" data-category="web">HTML</li>
+                <li class="skill-item" data-category="web">CSS & jQuery</li>
+            </ul>
+        </section>
+
+        <section class="section">
+            <h2>Languages Known</h2>
+            <ul class="skills-list">
+                <li class="skill-item">Kannada</li>
+                <li class="skill-item">English</li>
+                <li class="skill-item">Konkani</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Web Technology Lab | Resume - Damodar Hegde</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

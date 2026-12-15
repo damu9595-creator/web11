@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio | Bio-data - Damodar Hegde</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">Student Portfolio</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html" class="active">Bio-data</a></li>
+            </ul>
+            <div>
+                <button onclick="window.print()" class="btn-small">Print / Save PDF</button>
+                <button id="theme-toggle" class="btn-small">Dark Mode</button>
+            </div>
+        </nav>
+    </header>
+
+    <main class="container card">
+        <h1 class="center-title">BIO-DATA</h1>
+        <hr>
+
+        <table class="biodata-table">
+            <tr>
+                <th>Full Name</th>
+                <td>Damodar Hegde</td>
+            </tr>
+            <tr>
+                <th>University Seat Number (USN)</th>
+                <td>4CB24CS030</td>
+            </tr>
+            <tr>
+                <th>Age</th>
+                <td>20 Years</td>
+            </tr>
+            <tr>
+                <th>Course & Branch</th>
+                <td>B.E. in Computer Science & Engineering (CSE)</td>
+            </tr>
+            <tr>
+                <th>SGPA</th>
+                <td>7.1</td>
+            </tr>
+            <tr>
+                <th>CGPA</th>
+                <td>6.9</td>
+            </tr>
+            <tr>
+                <th>Languages Known</th>
+                <td>Kannada, English, Konkani</td>
+            </tr>
+            <tr>
+                <th>Programming Languages</th>
+                <td>JavaScript, Python, HTML</td>
+            </tr>
+        </table>
+
+        <section class="declaration">
+            <h2>Declaration</h2>
+            <p>
+                I hereby declare that all the information furnished above is true, complete, and correct to the best of my knowledge and belief.
+            </p>
+            <div class="signature-row">
+                <div>
+                    <p><strong>Place:</strong> Karnataka</p>
+                    <p><strong>Date:</strong> <span id="current-date"></span></p>
+                </div>
+                <div class="sign-box">
+                    <p><strong>(Damodar Hegde)</strong></p>
+                    <p>Signature</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Web Technology Lab | Bio-data - Damodar Hegde</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
